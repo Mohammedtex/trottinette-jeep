@@ -202,10 +202,7 @@ public class MainActivity extends Activity {
                 ctrl("Régulateur ON", card, v -> sendSetting(C_CRUISE, 1, "Régulateur activé")),
                 ctrl("Régulateur OFF", card, v -> sendSetting(C_CRUISE, 0, "Régulateur désactivé"))));
 
-        root.addView(label("Moteur (antivol)", 15, true, 0xFF9FB3C2));
-        root.addView(row(
-                ctrl("Déverrouiller", card, v -> sendSetting(C_LOCK, 0, "Moteur déverrouillé")),
-                ctrl("Verrouiller", card, v -> sendSetting(C_LOCK, 1, "Moteur verrouillé"))));
+        root.addView(label("Antivol et extinction : non pris en charge par le contrôleur de la 2xe (absents aussi de l'application officielle). Pour éteindre : bouton d'allumage de la trottinette.", 13, false, 0xFF9FB3C2));
 
         root.addView(label("Journal", 15, true, 0xFF9FB3C2));
         tLog = label("Allume la trottinette, ferme nRF Connect, puis appuie sur « Connecter ».", 12, false, 0xFFB0B8BD);
